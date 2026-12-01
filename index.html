@@ -3,45 +3,61 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GITA VERMAK - Katalog Harga</title>
+<title>GITA VERMAK - Urusan Pakaian</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#fdf6ee;padding:16px}
-.header{background:#6a1b9a;color:#fff;text-align:center;padding:24px 16px;border-radius:16px}
-.header h1{font-size:32px;letter-spacing:2px}
-.header p{margin-top:6px;opacity:.9}
-.info{background:#fff;padding:16px;border-radius:12px;margin:14px 0;text-align:center;line-height:1.7;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+body{background:#fff0f8;text-align:center}
+.top{background:#ff2e88;color:#fff;padding:10px;font-weight:bold}
+.logo-img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #ff2e88;margin-top:14px}
+.logo{font-size:38px;font-weight:900;line-height:1}
+.logo span:first-child{color:#ff2e88}.logo span:last-child{color:#00a8ff}
+.wa-big{background:#ff2e88;color:#fff;display:inline-block;padding:12px 22px;border-radius:30px;font-weight:900;font-size:20px;margin:12px 0;text-decoration:none}
+.free{color:#ff0000;font-weight:900;font-size:18px}
+section{background:#fff;margin:14px;border-radius:20px;padding:18px;text-align:left}
+h2{color:#ff2e88;text-align:center;margin-bottom:12px}
+h2.blue{color:#00a8ff}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#fff;border-radius:12px;padding:14px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.card .emoji{font-size:40px}
-.card h3{font-size:15px;margin:8px 0 4px}
-.card p{font-size:13px;color:#666}
-.price{color:#6a1b9a;font-weight:bold;font-size:18px;margin-top:6px}
-.wa{display:block;background:#25D366;color:#fff;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:14px;font-size:18px}
-.footer{text-align:center;margin-top:12px;color:#888;font-size:12px}
-@media(max-width:480px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:#fff0f8;border-radius:16px;padding:12px;text-align:center;text-decoration:none;color:#333;display:block}
+.card:active{transform:scale(.97)}
+.card img{width:100%;height:130px;object-fit:cover;border-radius:12px}
+.card h3{font-size:14px;margin:8px 0 4px}
+.price{color:#00a8ff;font-weight:900;font-size:20px}
+.klik{font-size:11px;color:#ff2e88;font-weight:bold;margin-top:4px}
+.btn{display:block;background:#25D366;color:#fff;padding:13px;border-radius:30px;font-weight:bold;text-align:center;margin-top:14px;text-decoration:none}
+.btn-blue{background:#00a8ff}
+footer{padding:16px;color:#888;font-size:12px}
 </style>
 </head>
 <body>
-<div class="header">
-<h1>GITA VERMAK</h1>
-<p>Sempurnakan Pakaianmu Dengan Sentuhan Terbaik</p>
-</div>
-<div class="info">
-<b>📍 Perumahan Graha Indah Curug Blok A1 No.1 RT 04/10 Curug, Tangerang, Banten</b><br>
-🕐 Buka Setiap Hari 07.00 - 21.00<br>
-📱 WA: 085150972541
-</div>
-<h2 style="text-align:center;margin-bottom:12px">KATALOG HARGA</h2>
+<div class="top">✨ BUKA SETIAP HARI 07.00 - 21.00 ✨</div>
+<img class="logo-img" src="logo%20GITA%20VERMAK%20ungu.jpg" alt="GITA VERMAK">
+<div class="logo"><span>GITA</span> <span>VERMAK</span></div>
+<p style="font-weight:bold;color:#555">Urusan Pakaian - Curug, Tangerang</p>
+<a class="wa-big" href="https://wa.me/6285150972541">📱 0851-5097-2541</a>
+<div class="free">❤️ FREE ANTAR-JEMPUT AREA CURUG ❤️</div>
+
+<section>
+<h2>MELAYANI :</h2>
+<p style="line-height:2;text-align:center">🫧 Permak Celana & Baju<br>🫧 Permak Gaun, Seragam & Kebaya<br>🫧 Ganti Resleting & Kancing<br>🫧 Jahit Robek / Lepas Jahitan<br>🫧 Permak Tas, Gorden & Bedcover</p>
+</section>
+
+<section>
+<h2 class="blue">DAFTAR HARGA - KLIK PRODUKNYA 👇</h2>
 <div class="grid">
-<div class="card"><div class="emoji">🪡</div><h3>Jarum Mesin Jahit</h3><p>Jarum berkualitas</p><div class="price">Rp 15.000</div></div>
-<div class="card"><div class="emoji">🧵</div><h3>Benang Jahit</h3><p>Benang kuat & awet</p><div class="price">Rp 29.000</div></div>
-<div class="card"><div class="emoji">✂️</div><h3>Gunting Kain Standar</h3><p>Tajam & nyaman</p><div class="price">Rp 20.500</div></div>
-<div class="card"><div class="emoji">📏</div><h3>Meteran Pita 150cm</h3><p>Meteran pita biasa</p><div class="price">Rp 2.000</div></div>
-<div class="card"><div class="emoji">🔘</div><h3>Kancing Baju 10pcs</h3><p>Isi 10 pcs</p><div class="price">Rp 4.500</div></div>
-<div class="card"><div class="emoji">📎</div><h3>Peniti 12pcs</h3><p>Isi 12 pcs</p><div class="price">Rp 2.000</div></div>
+<a class="card" href="https://wa.me/6285150972541?text=Halo,%20mau%20beli%20Jarum%20Mesin%20Jahit%20Rp15.000"><img src="jarum.jpg"><h3>Jarum Mesin Jahit</h3><div class="price">Rp 15.000</div><div class="klik">👆 KLIK UNTUK PESAN</div></a>
+<a class="card" href="https://wa.me/6285150972541?text=Halo,%20mau%20beli%20Benang%20Jahit%20Rp29.000"><img src="benang.jpg"><h3>Benang Jahit</h3><div class="price">Rp 29.000</div><div class="klik">👆 KLIK UNTUK PESAN</div></a>
+<a class="card" href="https://wa.me/6285150972541?text=Halo,%20mau%20beli%20Gunting%20Kain%20Rp20.500"><img src="gunting.jpg"><h3>Gunting Kain Standar</h3><div class="price">Rp 20.500</div><div class="klik">👆 KLIK UNTUK PESAN</div></a>
+<a class="card" href="https://wa.me/6285150972541?text=Halo,%20mau%20beli%20Meteran%20Pita%20Rp2.000"><img src="meteran.jpg"><h3>Meteran Pita 150cm</h3><div class="price">Rp 2.000</div><div class="klik">👆 KLIK UNTUK PESAN</div></a>
+<a class="card" href="https://wa.me/6285150972541?text=Halo,%20mau%20beli%20Kancing%20Baju%20Rp4.500"><img src="kancing.jpg"><h3>Kancing Baju 10pcs</h3><div class="price">Rp 4.500</div><div class="klik">👆 KLIK UNTUK PESAN</div></a>
+<a class="card" href="https://wa.me/6285150972541?text=Halo,%20mau%20beli%20Peniti%20Rp2.000"><img src="peniti.jpg"><h3>Peniti 12pcs</h3><div class="price">Rp 2.000</div><div class="klik">👆 KLIK UNTUK PESAN</div></a>
 </div>
-<a class="wa" href="https://wa.me/6285150972541">Chat WA Sekarang</a>
-<div class="footer">Harga Terbaik • Kualitas Terjamin • Siap Kirim Area Tangerang</div>
+<a class="btn" href="https://wa.me/6285150972541">CHAT WA SEKARANG</a>
+</section>
+
+<section style="text-align:center">
+<h2>📍 ALAMAT</h2>
+Perumahan Graha Indah Curug Blok A1 No.1 RT 04/10<br>Curug, Tangerang, Banten<br>🕐 Buka Setiap Hari 07.00 - 21.00
+</section>
+<footer>© GITA VERMAK - Harga Terbaik • Kualitas Terjamin</footer>
 </body>
 </html>
